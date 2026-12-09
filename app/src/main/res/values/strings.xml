@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">KosBudget</string>
+    <string name="splash_tagline">Atur uang kos,\nlebih tenang setiap hari!</string>
+    <string name="splash_start_button">Mulai Sekarang</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="greeting_title">Hai, Anak Kos!</string>
+    <string name="greeting_subtitle">Semangat atur anggarannya</string>
+    <string name="summary_title">Ringkasan Anggaran Bulanan</string>
+    <string name="per_month">/ bulan</string>
+    <string name="total_mandatory">Total Biaya Wajib</string>
+    <string name="remaining_money">Sisa Uang</string>
+    <string name="remaining_days">Sisa Hari</string>
+    <string name="daily_allowance">Jatah Harian</string>
+    <string name="main_menu">Menu Utama</string>
+    <string name="menu_monthly_budget">Input Uang\nBulanan</string>
+    <string name="menu_mandatory">Biaya\nWajib</string>
+    <string name="menu_daily_expense">Pengeluaran\nHarian</string>
+    <string name="menu_analytics">Dashboard</string>
+    <string name="expense_history">Riwayat Pengeluaran</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="expense_saved_banner">Pengeluaran berhasil dicatat!</string>
+    <string name="budget_saved_banner">Anggaran bulanan berhasil disimpan!</string>
+    <string name="mandatory_saved_banner">Biaya wajib berhasil diperbarui!</string>
+    <string name="save">Simpan</string>
+    <string name="back">Kembali</string>
+</resources>

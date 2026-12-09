@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft lavender house interior -->
+    <path
+        android:fillColor="#EDE7FF"
+        android:pathData="M32,47 L32,76 C32,79 34,81 37,81 L71,81 C74,81 76,79 76,76 L76,47 L54,30 Z" />
+
+    <!-- Bold white roof -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,23 L23,47 L28.5,52 L54,32.5 L79.5,52 L85,47 Z" />
+
+    <!-- Green cash bill peeking out of wallet -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M43,48 L63,41 L66,52 L45,56 Z" />
+
+    <!-- Crisp white wallet body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,51 C37,48.8 38.8,47 41,47 L67,47 C69.2,47 71,48.8 71,51 L71,72 C71,74.2 69.2,76 67,76 L41,76 C38.8,76 37,74.2 37,72 Z" />
+
+    <!-- Wallet clasp strap -->
+    <path
+        android:fillColor="#4B2EC5"
+        android:pathData="M59,56 L73,56 C74.7,56 76,57.3 76,59 L76,65 C76,66.7 74.7,68 73,68 L59,68 C56.8,68 55,66.2 55,64 L55,60 C55,57.8 56.8,56 59,56 Z" />
+
+    <!-- Gold wallet button -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M62,59.5 A2.5,2.5 0 1,1 61.99,59.5 Z" />
+
+</vector>
