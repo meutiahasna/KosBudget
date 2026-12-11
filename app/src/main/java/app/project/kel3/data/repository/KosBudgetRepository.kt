@@ -6,6 +6,7 @@ import app.project.kel3.data.local.dao.MandatoryExpenseDao
 import app.project.kel3.data.local.entity.BudgetEntity
 import app.project.kel3.data.local.entity.DailyExpenseEntity
 import app.project.kel3.data.local.entity.MandatoryExpenseEntity
+import app.project.kel3.domain.DateUtils
 import kotlinx.coroutines.flow.Flow
 
 class KosBudgetRepository(
@@ -23,11 +24,16 @@ class KosBudgetRepository(
         }
     }
 
-    suspend fun saveBudget(monthlyAmount: Long, endDateMillis: Long) {
+    suspend fun saveBudget(
+        monthlyAmount: Long,
+        endDateMillis: Long,
+        startDateMillis: Long = DateUtils.normalizeUtcMidnight(System.currentTimeMillis()),
+    ) {
         budgetDao.upsertBudget(
             BudgetEntity(
                 id = 1,
                 monthlyAmount = monthlyAmount.coerceAtLeast(0L),
+                startDateMillis = startDateMillis,
                 endDateMillis = endDateMillis,
                 updatedAtMillis = System.currentTimeMillis(),
             )

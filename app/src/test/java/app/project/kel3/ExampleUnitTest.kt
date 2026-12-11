@@ -1,4 +1,4 @@
-package app.project
+package app.project.kel3
 
 import org.junit.Assert.*
 import org.junit.Test

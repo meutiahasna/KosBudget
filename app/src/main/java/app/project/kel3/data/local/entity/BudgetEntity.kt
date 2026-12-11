@@ -7,6 +7,7 @@ import androidx.room.PrimaryKey
 data class BudgetEntity(
     @PrimaryKey val id: Int = 1,
     val monthlyAmount: Long,
+    val startDateMillis: Long = 0L,
     val endDateMillis: Long,
     val updatedAtMillis: Long = System.currentTimeMillis(),
 )

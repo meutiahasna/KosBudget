@@ -9,7 +9,7 @@ import app.project.kel3.data.local.entity.MandatoryExpenseEntity
 import app.project.kel3.data.repository.KosBudgetRepository
 import app.project.kel3.domain.BudgetCalculator
 import app.project.kel3.domain.BudgetSummary
-
+import app.project.kel3.domain.DateUtils
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -50,10 +50,15 @@ class KosBudgetViewModel(
         repository.dailyExpensesFlow,
         feedbackBannerFlow,
     ) { budget, mandatory, daily, banner ->
+        val activePeriodExpenses = if (budget != null && budget.startDateMillis > 0L) {
+            daily.filter { it.dateMillis >= budget.startDateMillis }
+        } else {
+            daily
+        }
         val summary = BudgetCalculator.calculate(
             budget = budget,
             mandatoryExpenses = mandatory,
-            dailyExpenses = daily,
+            dailyExpenses = activePeriodExpenses,
         )
         KosBudgetUiState(
             isLoading = false,
@@ -71,7 +76,25 @@ class KosBudgetViewModel(
 
     fun saveMonthlyBudget(monthlyAmount: Long, endDateMillis: Long) {
         viewModelScope.launch {
-            repository.saveBudget(monthlyAmount, endDateMillis)
+            val currentState = uiState.value
+            val currentBudget = currentState.budget
+            val todayMillis = DateUtils.normalizeUtcMidnight(System.currentTimeMillis())
+
+            val resolvedStartDateMillis = if (
+                currentBudget == null ||
+                currentBudget.startDateMillis <= 0L ||
+                currentState.summary.isPeriodExpired
+            ) {
+                todayMillis
+            } else {
+                currentBudget.startDateMillis
+            }
+
+            repository.saveBudget(
+                monthlyAmount = monthlyAmount,
+                endDateMillis = endDateMillis,
+                startDateMillis = resolvedStartDateMillis,
+            )
             feedbackBannerFlow.value = FeedbackBannerType.BUDGET_SAVED
         }
     }

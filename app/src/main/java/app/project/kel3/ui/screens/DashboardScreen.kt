@@ -576,6 +576,25 @@ private fun MonthlySummaryCard(
                         modifier = Modifier.padding(vertical = 10.dp, horizontal = 12.dp),
                     )
                 }
+            } else if (summary.isPeriodExpired) {
+                Spacer(modifier = Modifier.height(12.dp))
+                Surface(
+                    color = PastelAmberBg,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(12.dp))
+                        .clickable(onClick = onSetupBudgetClick)
+                        .testTag("expired_budget_prompt"),
+                ) {
+                    Text(
+                        text = "Periode anggaran telah habis. Ketuk untuk mulai periode baru →",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = Color(0xFF92400E),
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.padding(vertical = 10.dp, horizontal = 12.dp),
+                    )
+                }
             } else if (summary.isOverBudget) {
                 Spacer(modifier = Modifier.height(10.dp))
                 Surface(

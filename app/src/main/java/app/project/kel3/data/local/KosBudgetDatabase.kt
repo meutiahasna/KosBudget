@@ -18,7 +18,7 @@ import app.project.kel3.data.local.entity.MandatoryExpenseEntity
         MandatoryExpenseEntity::class,
         DailyExpenseEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = false,
 )
 abstract class KosBudgetDatabase : RoomDatabase() {
@@ -36,7 +36,7 @@ abstract class KosBudgetDatabase : RoomDatabase() {
                     context.applicationContext,
                     KosBudgetDatabase::class.java,
                     "kosbudget_database",
-                ).build().also { INSTANCE = it }
+                ).fallbackToDestructiveMigration().build().also { INSTANCE = it }
             }
         }
     }

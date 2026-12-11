@@ -1,4 +1,4 @@
-package app.project
+package app.project.kel3
 
 import android.content.Context
 import androidx.compose.ui.test.assertIsDisplayed
