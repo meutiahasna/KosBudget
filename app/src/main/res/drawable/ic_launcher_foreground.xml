@@ -5,34 +5,70 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Soft lavender house interior -->
-    <path
-        android:fillColor="#EDE7FF"
-        android:pathData="M32,47 L32,76 C32,79 34,81 37,81 L71,81 C74,81 76,79 76,76 L76,47 L54,30 Z" />
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.6667"
+        android:scaleY="0.6667">
 
-    <!-- Bold white roof -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,23 L23,47 L28.5,52 L54,32.5 L79.5,52 L85,47 Z" />
+        <!-- Sparkle Kiri -->
+        <path
+            android:fillColor="#FACC15"
+            android:pathData="M15.1,41.6 Q15.1,47.5 21.1,47.5 Q15.1,47.5 15.1,53.5 Q15.1,47.5 9.2,47.5 Q15.1,47.5 15.1,41.6 Z" />
 
-    <!-- Green cash bill peeking out of wallet -->
-    <path
-        android:fillColor="#4ADE80"
-        android:pathData="M43,48 L63,41 L66,52 L45,56 Z" />
+        <!-- Sparkle Kanan -->
+        <path
+            android:fillColor="#FACC15"
+            android:pathData="M94.0,54.5 Q94.0,60.5 99.9,60.5 Q94.0,60.5 94.0,66.4 Q94.0,60.5 88.0,60.5 Q94.0,60.5 94.0,54.5 Z" />
 
-    <!-- Crisp white wallet body -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M37,51 C37,48.8 38.8,47 41,47 L67,47 C69.2,47 71,48.8 71,51 L71,72 C71,74.2 69.2,76 67,76 L41,76 C38.8,76 37,74.2 37,72 Z" />
+        <!-- Garis Dinding Rumah -->
+        <path
+            android:pathData="M24.8,46.4 L24.8,90.7 L83.2,90.7 L83.2,46.4"
+            android:strokeColor="#5B44D6"
+            android:strokeWidth="7.0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
 
-    <!-- Wallet clasp strap -->
-    <path
-        android:fillColor="#4B2EC5"
-        android:pathData="M59,56 L73,56 C74.7,56 76,57.3 76,59 L76,65 C76,66.7 74.7,68 73,68 L59,68 C56.8,68 55,66.2 55,64 L55,60 C55,57.8 56.8,56 59,56 Z" />
+        <!-- Garis Atap Rumah -->
+        <path
+            android:pathData="M14.0,50.8 L54.0,18.4 L94.0,50.8"
+            android:strokeColor="#5B44D6"
+            android:strokeWidth="8.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
 
-    <!-- Gold wallet button -->
-    <path
-        android:fillColor="#FACC15"
-        android:pathData="M62,59.5 A2.5,2.5 0 1,1 61.99,59.5 Z" />
+        <!-- Uang Hijau Menyembul (sedikit miring) -->
+        <group
+            android:pivotX="56.2"
+            android:pivotY="52.9"
+            android:rotation="-12">
+            <path
+                android:fillColor="#4ADE80"
+                android:pathData="M43.2,41.0 L67.0,41.0 Q70.2,41.0 70.2,44.2 L70.2,57.2 Q70.2,60.5 67.0,60.5 L43.2,60.5 Q40.0,60.5 40.0,57.2 L40.0,44.2 Q40.0,41.0 43.2,41.0 Z" />
+            <path
+                android:pathData="M46.4,44.3 L63.7,44.3 Q65.9,44.3 65.9,46.4 L65.9,52.9 Q65.9,55.1 63.7,55.1 L46.4,55.1 Q44.3,55.1 44.3,52.9 L44.3,46.4 Q44.3,44.3 46.4,44.3 Z"
+                android:strokeColor="#16A34A"
+                android:strokeWidth="2.0" />
+        </group>
 
+        <!-- Badan Dompet Ungu -->
+        <path
+            android:fillColor="#8B74F9"
+            android:pathData="M37.8,50.8 L70.2,50.8 Q76.7,50.8 76.7,57.2 L76.7,77.8 Q76.7,84.2 70.2,84.2 L37.8,84.2 Q31.3,84.2 31.3,77.8 L31.3,57.2 Q31.3,50.8 37.8,50.8 Z" />
+        <path
+            android:pathData="M37.8,50.8 L70.2,50.8 Q76.7,50.8 76.7,57.2 L76.7,77.8 Q76.7,84.2 70.2,84.2 L37.8,84.2 Q31.3,84.2 31.3,77.8 L31.3,57.2 Q31.3,50.8 37.8,50.8 Z"
+            android:strokeColor="#4630B8"
+            android:strokeWidth="3.2" />
+
+        <!-- Pengunci Dompet -->
+        <path
+            android:fillColor="#5B44D6"
+            android:pathData="M65.9,60.5 L75.6,60.5 Q81.0,60.5 81.0,65.9 L81.0,69.1 Q81.0,74.5 75.6,74.5 L65.9,74.5 Q60.5,74.5 60.5,69.1 L60.5,65.9 Q60.5,60.5 65.9,60.5 Z" />
+
+        <!-- Kancing Dompet -->
+        <path
+            android:fillColor="#EDE7FF"
+            android:pathData="M67.5,64.5 A3.0,3.0 0 1,1 67.49,64.5 Z" />
+
+    </group>
 </vector>
