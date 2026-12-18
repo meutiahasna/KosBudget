@@ -12,7 +12,7 @@ android {
   compileSdk = 37
 
   defaultConfig {
-    applicationId = "app.project.kel3"
+    applicationId = "app.project.kel3b"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
